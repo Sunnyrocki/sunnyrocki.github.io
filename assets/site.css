@@ -18,7 +18,7 @@ header{border-bottom:1px solid var(--line)}
 .bar{justify-content:space-between;gap:18px;min-height:82px}
 .logo{gap:10px;font-size:22px;letter-spacing:-.045em;font-weight:750;white-space:nowrap;color:var(--navy)}
 .logo span span{color:var(--blue)}
-.logo img{width:41px;height:auto}
+.logo img{width:52px;height:auto}
 .logo,nav a,.button,.more{text-decoration:none}
 nav{gap:clamp(18px,3vw,42px);font-size:15px;font-weight:550}
 nav a{color:#2e4264}
@@ -86,7 +86,7 @@ aside{background:var(--tint);padding:22px 26px;border-radius:14px;margin:24px 0}
 .notice{background:var(--paper);padding:24px;border-radius:15px;margin-top:34px}
 .notice h3{margin-top:0}
 @media(max-width:940px){
-.bar{padding-block:17px;flex-wrap:wrap}.logo{font-size:20px}.logo img{width:34px}nav{font-size:14px;gap:17px}
+.bar{padding-block:17px;flex-wrap:wrap}.logo{font-size:20px}.logo img{width:44px}nav{font-size:14px;gap:17px}
 .splash{min-height:unset}.splash h1{font-size:5.85vw}.illustration{width:114%;margin-left:-5%}.grid{gap:17px}.card{padding:24px}.water{width:115px;height:115px}.identity h3{font-size:25px}
 .foot>div:first-child{width:100%}}
 @media(max-width:780px){
